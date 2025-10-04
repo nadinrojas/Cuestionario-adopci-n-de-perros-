@@ -1,0 +1,249 @@
+---
+title: "Cuestionario sobre Adopción de Perros y Tenencia Responsable"
+output: html_document
+date: "2025-10-04"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+---
+---
+
+---
+title: "Cuestionario sobre Adopción de Perros y Tenencia Responsable"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+    theme: cosmo
+    highlight: tango
+    
+---
+
+<div style="text-align: center; margin-top: 20px; margin-bottom: 30px;">
+  <h2 style="color: #8B4513; font-size: 20x; margin-bottom: 5px; font-weight: bold;">Nadin Rojas Lopez</h2>
+  <p style="color: #A0522D; font-size: 18px; font-style: italic; margin-top: 5px;">Big Data</p>
+</div>
+---
+
+<style>
+/* Gradiente de fondo general */
+body {
+  background: linear-gradient(135deg, #FFF8DC 0%, #FFE4E1 25%, #DEB887 50%, #F4A460 75%, #FFD700 100%);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor principal */
+.main-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(139, 69, 19, 0.2);
+  margin: 20px auto;
+}
+
+/* Título principal */
+h1.title {
+  color: #8B4513;
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(255, 192, 203, 0.3);
+  padding: 20px;
+  background: linear-gradient(90deg, #D2691E, #FFB6C1, #FFD700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Subtítulos h2 */
+h2 {
+  color: #A0522D;
+  border-left: 5px solid #FFB6C1;
+  padding-left: 15px;
+  margin-top: 30px;
+  background: linear-gradient(90deg, rgba(255, 182, 193, 0.2), transparent);
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+/* Subtítulos h3 */
+h3 {
+  color: #CD853F;
+  margin-top: 20px;
+}
+
+/* Enlaces */
+a {
+  color: #D2691E;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #FFB6C1;
+  text-decoration: underline;
+}
+
+/* Tabla de contenidos */
+#TOC {
+  background: linear-gradient(180deg, #FFF8DC, #FFE4E1);
+  border: 2px solid #DEB887;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* Botón del cuestionario */
+.btn-cuestionario {
+  display: inline-block;
+  background: linear-gradient(135deg, #D2691E, #FFB6C1, #FFD700);
+  color: white;
+  padding: 18px 40px;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(139, 69, 19, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 3px solid #8B4513;
+}
+
+.btn-cuestionario:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.6);
+  color: white;
+  text-decoration: none;
+}
+
+/* Contenedor centrado */
+.center-content {
+  text-align: center;
+  margin: 40px 0;
+  padding: 30px;
+  background: linear-gradient(135deg, rgba(255, 248, 220, 0.5), rgba(255, 228, 225, 0.5));
+  border-radius: 15px;
+  border: 2px dashed #D2691E;
+}
+
+/* Listas */
+ul, ol {
+  line-height: 1.8;
+}
+
+/* Énfasis */
+strong {
+  color: #8B4513;
+}
+
+em {
+  color: #CD853F;
+}
+
+/* Líneas horizontales */
+hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(90deg, #D2691E, #FFB6C1, #FFD700, #FFB6C1, #D2691E);
+  margin: 30px 0;
+  border-radius: 5px;
+}
+
+/* Párrafos */
+p {
+  text-align: justify;
+  line-height: 1.8;
+  color: #4A4A4A;
+}
+
+/* Caja de autor y fecha */
+h4.author, h4.date {
+  text-align: center;
+  color: #A0522D;
+  font-style: italic;
+}
+
+/* Bloques de código */
+code {
+  background-color: #FFF8DC;
+  color: #8B4513;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Sección de agradecimientos */
+.agradecimientos {
+  background: linear-gradient(135deg, #FFE4E1, #FFF8DC);
+  padding: 25px;
+  border-radius: 15px;
+  border-left: 5px solid #FFD700;
+  margin-top: 30px;
+  box-shadow: 0 4px 15px rgba(210, 105, 30, 0.2);
+}
+
+/* Iconos decorativos */
+h2::before {
+  content: "🐾 ";
+  font-size: 1.2em;
+}
+</style>
+
+## Introducción
+
+La adopción de perros representa una alternativa responsable y humanitaria frente a la compra de mascotas, contribuyendo significativamente a la reducción del abandono animal y al bienestar de los animales sin hogar. En Costa Rica, miles de perros se encuentran en refugios y albergues esperando una segunda oportunidad para formar parte de una familia.
+
+Este cuestionario surge como parte de un ejercicio académico que busca explorar las percepciones, actitudes y experiencias de la población costarricense respecto a la adopción de perros. Comprender los factores que influyen en la decisión de adoptar, así como las barreras que enfrentan las personas interesadas, es fundamental para promover una cultura de tenencia responsable y fomentar la adopción como primera opción.
+
+A través de esta encuesta, se recopilará información valiosa que permitirá identificar patrones de comportamiento, preferencias y necesidades de los potenciales adoptantes, así como evaluar el nivel de conciencia sobre la importancia de la adopción responsable de animales de compañía.
+
+## Objetivo General
+
+Analizar las percepciones, actitudes y factores que influyen en la decisión de adoptar perros entre la población costarricense, con el fin de identificar oportunidades para promover la adopción responsable y reducir el abandono animal.
+
+## Población Meta
+
+La población objetivo de este cuestionario está conformada por **personas mayores de 18 años residentes en Costa Rica**, sin distinción de género, nivel socioeconómico, estado civil o nivel educativo. Se busca captar la diversidad de perspectivas tanto de personas que ya han adoptado mascotas como de aquellas que están considerando hacerlo o que aún no han tenido esta experiencia.
+
+## Sobre esta Tarea
+
+Este proyecto forma parte de una asignación académica que tiene como propósito aplicar técnicas de recolección de datos mediante cuestionarios digitales. El proceso incluye:
+
+1. **Diseño del cuestionario** siguiendo principios metodológicos de investigación social
+2. **Recolección de datos** a través de Google Forms
+3. **Análisis de resultados** utilizando R y R Markdown
+4. **Publicación del informe** en un repositorio de GitHub para compartir los hallazgos
+
+Los datos recopilados son completamente **anónimos y confidenciales**, y serán utilizados exclusivamente con fines académicos. Se agradece la participación voluntaria y honesta de todos los encuestados.
+
+---
+
+## Acceso al Cuestionario
+
+<div class="center-content">
+  <h3 style="color: #8B4513; margin-bottom: 20px;">¡Tu opinión es muy importante! 🐕</h3>
+  <p style="font-size: 16px; color: #555;">Para participar en este estudio, por favor complete el siguiente cuestionario que tomará aproximadamente <strong>5-7 minutos</strong>:</p>
+  <br>
+  <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAAbRpNoFUMEJaQjhKOFdYVVg3NjdWUjRFT0dBNUNZNS4u"target="_blank" class="btn-cuestionario">
+    📋 Acceder al Cuestionario
+  </a>
+</div>
+
+---
+
+<div class="agradecimientos">
+## Agradecimientos
+
+Agradecemos sinceramente su tiempo y disposición para completar este cuestionario. Su participación es fundamental para el desarrollo de este proyecto académico y contribuye al conocimiento sobre la adopción responsable de animales en Costa Rica.
+
+Si tiene alguna pregunta o comentario sobre este estudio, no dude en contactarnos.
+</div>
+
+---
+
+<p style="text-align: center; color: #A0522D; font-style: italic; margin-top: 40px;">
+*Última actualización: `r Sys.Date()`*
+</p>
